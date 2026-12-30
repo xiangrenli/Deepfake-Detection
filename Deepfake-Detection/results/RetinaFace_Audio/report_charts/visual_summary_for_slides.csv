@@ -1,0 +1,5 @@
+Model,Test_ACC,Test_AUC,Test_F1,Best_Val_AUC
+spatial_efficientnet_b0_aug0,0.84,0.9287,0.8353,
+dual_efficientnet_b0_aug1,0.76,0.8433,0.7717,
+temporal_efficientnet_b0_aug1,0.5455,0.7438,0.4444,
+spatial_efficientnet_b0_aug1,0.68,0.7723,0.641,0.8075

@@ -1,0 +1,10 @@
+Model,Compression,ACC,AUC,F1
+Spatial_No_Aug,Uncompressed,0.84,0.9287,0.8353
+Spatial_No_Aug,Medium_Q75,0.8286,0.9151,0.837
+Spatial_No_Aug,Heavy_Q40,0.7,0.7751,0.6749
+Spatial_Comp_Aug,Uncompressed,0.68,0.7723,0.641
+Spatial_Comp_Aug,Medium_Q75,0.64,0.7212,0.6038
+Spatial_Comp_Aug,Heavy_Q40,0.6143,0.6743,0.5794
+Dual_Comp_Aug,Uncompressed,0.76,0.8433,0.7717
+Dual_Comp_Aug,Medium_Q75,0.7314,0.8201,0.736
+Dual_Comp_Aug,Heavy_Q40,0.7114,0.78,0.7055

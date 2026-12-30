@@ -1,0 +1,5 @@
+Model Architecture,Test ACC,Test AUC,Test F1
+1. Spatial Baseline (No Aug),0.7429,0.8156,0.7458
+2. Spatial + Comp Aug,0.72,0.7943,0.7232
+3. Dual-Stream (Spatial + 2D-FFT),0.7686,0.8814,0.7477
+4. Spatio-Temporal (BiLSTM),0.5,0.6777,0.0

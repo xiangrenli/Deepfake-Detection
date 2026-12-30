@@ -1,0 +1,7 @@
+Model,Compression,ACC,AUC,F1
+No_Aug,Uncompressed,0.7,0.8009,0.6441
+No_Aug,Medium_Q75,0.6514,0.7576,0.5906
+No_Aug,Heavy_Q40,0.6286,0.7419,0.4882
+With_Comp_Aug,Uncompressed,0.6514,0.6947,0.6139
+With_Comp_Aug,Medium_Q75,0.6429,0.6787,0.613
+With_Comp_Aug,Heavy_Q40,0.6286,0.6762,0.6037

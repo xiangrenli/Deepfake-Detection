@@ -1,0 +1,2 @@
+Data_Dir,Train_Real,Train_Fake,Test_Total,ACC,AUC,F1,Precision,Fake_Recall,TN,FP,FN,TP
+data/raw_audio,75,76,33,0.7879,0.9338,0.7586,0.8462,0.6875,15,2,5,11
